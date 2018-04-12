@@ -40,6 +40,53 @@ Unit tests for the core code are in src/test/. To compile and run them:
 `make -f Makefile.test`
 `./cryptic-qt_test`
 
+### Compile Wallet Daemon
 
-Cryptic Explorer : http://164.138.217.90:3001
+`cd cryptic/`
+
+`cd cryptic/src/leveldb`
+
+`chmod 775 build_detect_platform `
+
+`sudo make libleveldb.a libmemenv.a`
+
+`cd ..`
+
+`$make -f makefile.unix USE_UPNP=1 USE_QRCODE=1 USE_UPNP=1`
+
+`sudo ./crypticd`
+
+### You will get a message stating there is no configuration file.
+
+`sudo nano ~/.cryptic/cryptic.conf`
+
+#### Add follw infor and Save the file.
+
+> rpcuser=youruser
+
+> rpcpassword=yourpassword
+
+> rpcallowip=*
+
+> rpcport=2332
+
+> daemon=1
+
+> server=1
+
+> gen=0
+
+> addnode=164.138.217.90
+
+`sudo ./crypticd`
+
+### Compile Qt Wallet
+
+`cd ..`
+
+`qmake USE_UPNP=-`
+
+`make`
+
+### Cryptic Explorer : http://164.138.217.90:3001
 
