@@ -100,5 +100,14 @@ Unit tests for the core code are in src/test/. To compile and run them:
 
 `make`
 
-### Cryptic Explorer : http://164.138.217.90:3001
+### Cryptic Mining Pool: http://164.138.217.90
+
+### STRATUM SERVERS
+
+`-o stratum+tcp://164.138.217.90:3433 -u <WALLET_ADDRESS> -p x`
+
+<WALLET_ADDRESS> should be valid for the currency you mine. DO NOT USE a BTC address here, the auto exchange is disabled!
+As optional password, you can use -p c=<SYMBOL> if yiimp does not set the currency correctly on the Wallet page.
+See the "Pool Status" area on the right for PORT numbers. Algorithms without associated coins are disabled.
+
 
