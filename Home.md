@@ -66,7 +66,7 @@ Unit tests for the core code are in src/test/. To compile and run them:
 
 > rpcpassword=yourpassword
 
-> rpcallowip=*
+> rpcallowip=127.0.0.1
 
 > rpcport=2300
 
@@ -82,6 +82,13 @@ Unit tests for the core code are in src/test/. To compile and run them:
 
 > addnode=164.138.216.95
 
+> addnode=185.203.116.210
+
+> addnode=62.176.117.67
+
+> addnode=159.65.193.255
+
+> addnode=125.2.87.220
 
 `sudo ./crypticd`
 
