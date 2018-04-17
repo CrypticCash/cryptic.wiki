@@ -101,6 +101,7 @@ Unit tests for the core code are in src/test/. To compile and run them:
 `make`
 
 ### Cryptic Mining Pool: http://164.138.217.90
+### Cryptic Mining Pool: http://164.138.217.156/
 
 ### STRATUM SERVERS
 
