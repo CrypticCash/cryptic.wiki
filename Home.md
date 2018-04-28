@@ -113,3 +113,4 @@ See the "Pool Status" area on the right for PORT numbers. Algorithms without ass
 
 
 ### CRYPTIC BLOCK EXPLORER http://159.65.193.255:3001
+### CRYPTIC BLOCK EXPLORER http://164.138.216.95
