@@ -93,6 +93,7 @@ Unit tests for the core code are in src/test/. To compile and run them:
 `sudo ./crypticd`
 
 ### Compile Qt Wallet
+![Cryptic Cash Wallet](https://pbs.twimg.com/media/DcWf00DX4AAiq5G.jpg)
 
 `cd ..`
 
