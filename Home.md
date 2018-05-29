@@ -116,5 +116,4 @@ As optional password, you can use -p c=<SYMBOL> if yiimp does not set the curren
 See the "Pool Status" area on the right for PORT numbers. Algorithms without associated coins are disabled.
 
 
-### CRYPTIC BLOCK EXPLORER http://159.65.193.255
-### CRYPTIC BLOCK EXPLORER http://164.138.216.95
+### [Cryptic Cash Block Explorer](http://explorer.crypticcash.org)
