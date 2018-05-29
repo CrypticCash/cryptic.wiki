@@ -90,8 +90,9 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 `make`
 
-### Cryptic Mining Pool: http://164.138.217.90
-### Cryptic Mining Pool: http://164.138.217.156/
+### Official Mining Pool - Cryptic Cash
+[http://164.138.217.90](Cryptic Cash Mining Pool)
+
 
 ### STRATUM SERVERS
 
