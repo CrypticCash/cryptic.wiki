@@ -51,21 +51,33 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 #### Add follw infor and Save the file.
 
-> > > rpcuser=youruser
-> > > rpcpassword=yourpassword
-> > > rpcallowip=127.0.0.1
-> > > rpcport=2300
-> > > daemon=1
-> > > server=1
-> > > gen=0
-> > > addnode=164.138.217.90
-> > > addnode=62.176.117.67
-> > > addnode=164.138.216.95
-> > > addnode=185.203.116.210
-> > 
+> rpcuser=youruser
+
+> rpcpassword=yourpassword
+
+> rpcallowip=127.0.0.1
+
+> rpcport=2300
+
+> daemon=1
+
+> server=1
+
+> gen=0
+
+> addnode=164.138.217.90
+
 > addnode=62.176.117.67
-> > > addnode=159.65.193.255
-> > > addnode=125.2.87.220
+
+> addnode=164.138.216.95
+
+> addnode=185.203.116.210
+
+> addnode=62.176.117.67
+
+> addnode=159.65.193.255
+
+> addnode=125.2.87.220
 
 `sudo ./crypticd`
 
