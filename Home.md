@@ -81,8 +81,8 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 `sudo ./crypticd`
 
+
 ### Compile Qt Wallet
-![Cryptic Cash Wallet](https://pbs.twimg.com/media/DcWf00DX4AAiq5G.jpg)
 
 `cd ..`
 
@@ -90,8 +90,8 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 `make`
 
-### Official Mining Pool - Cryptic Cash
-[http://164.138.217.90](Cryptic Cash Mining Pool)
+### [Official Mining Pool Cryptic Cash](http://164.138.217.90/)
+
 
 
 ### STRATUM SERVERS
