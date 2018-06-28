@@ -41,7 +41,7 @@ Testing and code review is the bottleneck for development; we get more pull requ
  
 ### To compile and run them:
 
-`$make -f makefile.unix USE_UPNP=1 USE_QRCODE=1 USE_UPNP=1`
+`make -f makefile.unix USE_UPNP=1 USE_QRCODE=1 USE_UPNP=1`
 
 `sudo ./crypticd`
 
