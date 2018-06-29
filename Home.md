@@ -73,8 +73,6 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 > addnode=185.203.116.210
 
-> addnode=62.176.117.67
-
 > addnode=159.65.193.255
 
 > addnode=125.2.87.220
