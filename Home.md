@@ -88,17 +88,9 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 `make`
 
-### [Official Mining Pool Cryptic Cash](http://164.138.217.90/)
-
-
-
-### STRATUM SERVERS
-
-`-o stratum+tcp://164.138.217.90:3433 -u <WALLET_ADDRESS> -p x`
-
-<WALLET_ADDRESS> should be valid for the currency you mine. DO NOT USE a BTC address here, the auto exchange is disabled!
-As optional password, you can use -p c=<SYMBOL> if yiimp does not set the currency correctly on the Wallet page.
-See the "Pool Status" area on the right for PORT numbers. Algorithms without associated coins are disabled.
-
-
 ### [Cryptic Cash Block Explorer](http://explorer.crypticcash.org)
+### www.crypticcash.org
+### www.explorer.crypticcash.org
+### www.wallet.crypticcash.org
+### www.paperwallet.crypticcash.org
+### www.pool.crypticcash.org
