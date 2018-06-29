@@ -1,4 +1,4 @@
-# Cryptic Cash is Peer-to-Peer Electronic Cash System
+# Cryptic Cash is Peer-to-Peer Electronic Cash
 ![CrypticCash](https://cdn-images-1.medium.com/max/1000/1*he1ZYme6rA7lPq1PIxZfwg.png)
 
 Our technology is revolutionizing the financial services industry by empowering millions across the globe to authenticate and transact immediately and without costly intermediaries.
