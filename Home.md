@@ -90,7 +90,6 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 ### [Cryptic Cash Block Explorer](http://explorer.crypticcash.org)
 ### www.crypticcash.org
-### www.explorer.crypticcash.org
 ### www.wallet.crypticcash.org
 ### www.paperwallet.crypticcash.org
 ### www.pool.crypticcash.org
