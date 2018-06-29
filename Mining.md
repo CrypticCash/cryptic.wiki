@@ -1,4 +1,4 @@
-# ## What is Cryptic Cash?
+## What is Cryptic Cash?
 Cryptic Peer-to-Peer Electronic Cash is decentralized cryptocurrency for daily payments. Our technology is revolutionizing the financial services industry by empowering millions across the globe to authenticate and transact immediately and without costly intermediaries. Cryptic Cash is decentralized peer to peer electronic cash system, a lite version of Bitcoin using scrypt as a proof-of-work algorithm.
 
 ### 2.5 minute block targets
