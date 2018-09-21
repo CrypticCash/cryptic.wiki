@@ -80,13 +80,6 @@ Testing and code review is the bottleneck for development; we get more pull requ
 `sudo ./crypticd`
 
 
-### Compile Qt Wallet
-
-`cd ..`
-
-`qmake USE_UPNP=-`
-
-`make`
 
 ### [Cryptic Cash Block Explorer](http://explorer.crypticcash.org)
 ### www.crypticcash.org
