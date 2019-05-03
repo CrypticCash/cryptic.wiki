@@ -65,17 +65,21 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 > gen=0
 
-> addnode=164.138.217.90
+> addnode=206.189.3.94
 
-> addnode=62.176.117.67
+> addnode=206.189.74.202
 
-> addnode=164.138.216.95
+> addnode=189.4.67.32
+
+> addnode=142.93.228.218
 
 > addnode=185.203.116.210
 
-> addnode=159.65.193.255
+> addnode=158.58.201.161
 
-> addnode=125.2.87.220
+> addnode=142.93.226.5
+
+> addnode=46.101.95.58
 
 `sudo ./crypticd`
 
@@ -85,4 +89,4 @@ Testing and code review is the bottleneck for development; we get more pull requ
 ### www.crypticcash.org
 ### www.wallet.crypticcash.org
 ### www.paperwallet.crypticcash.org
-### www.pool.crypticcash.org
+### www.airdrop.crypticcash.org
