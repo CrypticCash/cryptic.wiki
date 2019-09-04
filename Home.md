@@ -65,21 +65,17 @@ Testing and code review is the bottleneck for development; we get more pull requ
 
 > gen=0
 
-> addnode=206.189.3.94
+> addnode=157.245.73.88
 
-> addnode=206.189.74.202
+> addnode=134.209.218.203
 
 > addnode=189.4.67.32
 
-> addnode=142.93.228.218
-
-> addnode=185.203.116.210
+> addnode=77.66.200.240
 
 > addnode=158.58.201.161
 
-> addnode=142.93.226.5
 
-> addnode=46.101.95.58
 
 `sudo ./crypticd`
 
