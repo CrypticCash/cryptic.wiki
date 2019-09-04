@@ -12,5 +12,5 @@ Cryptic Peer-to-Peer Electronic Cash is decentralized cryptocurrency for daily p
 For more information, as well as an immediately usable, binary version of the Cryptic Cash client software, see http://www.crypticcash.org
 
 
-### www.pool.crypticcash.org
+### www.cryptic-mining.eu
 ### www.icopool.club
